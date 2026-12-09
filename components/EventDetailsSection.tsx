@@ -22,13 +22,13 @@ export default function EventDetailsSection({
       <section id="details" data-section className="snap-section">
         <div className="content-card">
           <SectionHeader eyebrow="EVENT DETAILS" />
-          <div className="event-grid grid grid-cols-1 md:grid-cols-2 gap-8 p-4"> {/* Sesuaikan background induk jika perlu */}
+          <div className="event-grid grid grid-cols-1 md:grid-cols-2 gap-8 min-[480px]:p-4 p-0"> {/* Sesuaikan background induk jika perlu */}
             {events.map((eventCard, index) => (
               <motion.article
                 key={eventCard.title}
                 {...fadeUp}
                 transition={{ duration: 0.75, delay: index * 0.12 }}
-                className="event-card flex flex-col items-center text-center p-6 text-white max-w-md mx-auto"
+                className="event-card flex flex-col items-center text-center p-2 min-[480px]:p-6 text-white max-w-md mx-auto"
               >
                 {/* Judul Acara (Contoh: HOLY MATRIMONY) */}
                 <h3 className="belgantFont text-white text-2xl md:text-3xl tracking-widest uppercase mb-6 font-semibold">

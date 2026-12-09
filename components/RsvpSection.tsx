@@ -78,11 +78,11 @@ export default function RsvpSection({
         <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card h-screen">
           <SectionHeader eyebrow="RSVP" />
           <h2 className="section-heading" style={{ margin: "1rem 0", fontSize: "1.5rem" }}>WILL YOU ATTEND?</h2>
-          <p className="section-copy mt-4" style={{ fontSize: "0.8rem" }}>
+          {/* <p className="section-copy mt-4" style={{ fontSize: "0.8rem" }}>
             We kindly request your prompt response to confirm your attendance at our
             upcoming event. Alongside your RSVP, please take a moment to extend your
             warm regards and best wishes.
-          </p>
+          </p> */}
           <form className="rsvp-form" onSubmit={onSubmit}>
             <label className="field">
               <span>NAME</span>
@@ -91,6 +91,8 @@ export default function RsvpSection({
                 onChange={(event) => onNameChange(event.target.value)}
                 placeholder="Guest Name"
                 style={{ height: '2.5rem' }}
+                maxLength={50}
+                required
               />
             </label>
 
@@ -132,6 +134,7 @@ export default function RsvpSection({
                 value={wishesText}
                 onChange={(event) => onWishesTextChange(event.target.value)}
                 placeholder="Write your wishes and blessings"
+                maxLength={500}
               />
             </label>
 
@@ -155,7 +158,7 @@ export default function RsvpSection({
                 <SkeletonWish key={i} />
               ))}
             </div>
-          ) : wishes.length ? (
+          ) : wishes?.length ? (
             <div className="wishes-list h-auto flex flex-col gap-4">
               {currentWishes.map((wish, index) => (
                 <motion.article
