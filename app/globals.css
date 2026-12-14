@@ -742,17 +742,31 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+
   min-height: 2.5rem;
   padding: 0.85rem 1.4rem;
+
   border-radius: 15px;
-  background: #ffffff00;
+
+  /* Background fallback */
+  background-color: transparent;
+  background-color: rgba(255, 255, 255, 0.02);
+
   color: var(--foreground);
+
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-size: 0.74rem;
   font-weight: 700;
+
+  /* Shadow fallback */
+  box-shadow: 1px 1px 5px rgb(255, 255, 255);
+  -webkit-box-shadow: 1px 1px 5px rgb(255, 255, 255);
+
+  /* Browser compatibility */
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
-  box-shadow: 1px 1px 5px #fff;
+
   animation: shadow-blur 1.5s ease-in-out infinite;
 }
 
