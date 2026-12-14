@@ -89,7 +89,8 @@ export default function CoupleSection() {
                             whileInView={{ opacity: 1 }}
                             viewport={{ once: false, amount: 0.25 }}
                             transition={{ duration: 0.75, delay: 0.9 }}
-                            className="inline-link py-1 px-4 bg-white/60 rounded-xl opacity-100 hover:opacity-100 transition-opacity"
+                            className="inline-link py-1 px-4 bg-white rounded-xl opacity-100 hover:opacity-100 transition-opacity"
+                            style={{ backgroundColor: 'rgba(255, 255, 255, 0.6)' }}
                             href="https://instagram.com/yhskris"
                             target="_blank"
                             rel="noreferrer"
@@ -163,7 +164,8 @@ export default function CoupleSection() {
                             whileInView={{ opacity: 1 }}
                             viewport={{ once: false, amount: 0.25 }}
                             transition={{ duration: 0.75, delay: 0.9 }}
-                            className="inline-link py-1 px-4 bg-white/60 rounded-xl opacity-100 hover:opacity-100 transition-opacity"
+                            className="inline-link py-1 px-4 bg-white/ rounded-xl opacity-100 hover:opacity-100 transition-opacity"
+                            style={{ backgroundColor: 'rgba(255, 255, 255, 0.6)' }}
                             href="https://instagram.com/lis.lingz"
                             target="_blank"
                             rel="noreferrer"

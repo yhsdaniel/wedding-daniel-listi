@@ -74,7 +74,7 @@ export default function Cover({ invitationOpen, setInvitationOpen, audioRef, set
                             <button
                                 type="button"
                                 className="pill-button cover-button"
-                                style={{ boxShadow: '1px 1px 5px #fff' }}
+                                style={{ boxShadow: '1px 1px 5px rgba(255, 255, 255, 1)' }}
                                 onClick={() => {
                                     setInvitationOpen(true);
                                     audioRef.current?.play();

@@ -78,7 +78,8 @@ export default function EventDetailsSection({
 
                 {/* === TOMBOL GOOGLE MAPS (Pill-Button) === */}
                 <a
-                  className="mt-8 px-8 py-2.5 bg-white/20 hover:bg-white/30 text-white border border-white/30 rounded-full text-xs md:text-sm tracking-widest font-semibold uppercase transition-all duration-300 shadow-md backdrop-blur-sm"
+                  className="mt-8 px-8 py-2.5 bg-white/ hover:bg-white/30 text-white border border-white/30 rounded-full text-xs md:text-sm tracking-widest font-semibold uppercase transition-all duration-300 shadow-md backdrop-blur-sm"
+                  style={{ backgroundColor: 'rgba(255, 255, 255, 0.2)' }}
                   href={eventCard.mapsUrl}
                   target="_blank"
                   rel="noreferrer"

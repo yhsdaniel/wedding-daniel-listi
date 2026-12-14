@@ -71,7 +71,8 @@ export default function CountdownCard({ countdown, calendarUrl }: CountdownProps
         whileInView={{ opacity: 1 }}
         viewport={{ amount: 0.25 }}
         transition={{ duration: 0.75, delay: 0.6 }}
-        className="text-xs my-8 bg-white/30 hover:bg-white/30 px-7 py-3 rounded-2xl reanimate fade delay-6"
+        className="text-xs my-8 bg-white hover:bg-white/30 px-7 py-3 rounded-2xl reanimate fade delay-6"
+        style={{ backgroundColor: "rgba(255, 255, 255, 0.3)" }}
         href={calendarUrl}
         target="_blank"
         rel="noreferrer"
