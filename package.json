@@ -16,7 +16,6 @@
     "lucide-react": "^1.16.0",
     "next": "16.2.6",
     "next-cloudinary": "^6.18.8",
-    "postcss": "^8.5.15",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-hot-toast": "^2.6.0"
@@ -26,8 +25,10 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "autoprefixer": "^10.7.1",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.0",
     "typescript": "^5"
   }
