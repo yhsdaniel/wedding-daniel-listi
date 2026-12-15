@@ -82,7 +82,7 @@ export default function CoupleSection() {
                             viewport={{ once: false, amount: 0.25 }}
                             transition={{ duration: 0.75, delay: 0.8 }}
                         >
-                            Mr. Johan A. / Lo Swie Djiang (Father) <br /> Mrs. Heri P. / Lie Pik Tjiam (Mother)
+                            Mr. Johan Andrianto / Lo Swie Djiang (Father) <br /> Mrs. Heri Februariningsih / Lie Pik Tjiam (Mother)
                         </motion.p>
                         <motion.a
                             initial={{ opacity: 0 }}
@@ -157,7 +157,7 @@ export default function CoupleSection() {
                             viewport={{ once: false, amount: 0.25 }}
                             transition={{ duration: 0.75, delay: 0.8 }}
                         >
-                            Mr. Jaka M. / Tan Tian Liong (Father) <br /> Mrs. Muflihah (Mother)
+                            Mr. Jaka Musada / Tan Tian Liong (Father) <br /> Mrs. Muflihah (Mother)
                         </motion.p>
                         <motion.a
                             initial={{ opacity: 0 }}

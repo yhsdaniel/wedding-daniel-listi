@@ -46,7 +46,7 @@ import Image from "next/image";
 
 const playfair = Playfair_Display({ subsets: ['latin'], weight: '400' });
 
-const defaultAttendance = "Attend";
+const defaultAttendance = "Hadir";
 const wishesPerPage = 5;
 
 const supabase = createClient();
@@ -60,7 +60,7 @@ type RsvpRow = {
 
 const mapRsvpToWish = (item: RsvpRow): Wish => ({
   name: item.name,
-  attendance: item.attendance ? "Attend" : "Not Attend",
+  attendance: item.attendance ? "Hadir" : "Tidak Hadir",
   guests: item.guest || 1,
   message: item.note || "",
 });
@@ -227,8 +227,8 @@ export default function Home() {
 
     const newRsvp = {
       name: guestName.trim(),
-      attendance: attendance === "Attend",
-      guest: attendance === "Attend" ? guestCount : 0,
+      attendance: attendance === "Hadir",
+      guest: attendance === "Hadir" ? guestCount : 0,
       note: wishesText.trim(),
     };
 
