@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react'
-import { motion } from "framer-motion";
+import { motion, px } from "framer-motion";
 import { groomImage, brideImage } from '@/lib/invitationData';
 import Image from 'next/image';
 
@@ -110,14 +110,15 @@ export default function CoupleSection() {
                         src={brideImage}
                         alt="background cover"
                         fill
-                        style={{
-                            objectFit: 'cover',
-                            backgroundPosition: 'center',
-                            zIndex: -1,
-                        }}
+                        // style={{
+                        //     objectFit: 'cover',
+                        //     backgroundPosition: 'center',
+                        //     zIndex: -1,
+                        // }}
                         priority
                         sizes='(max-width: 768px) 100vw, 800px'
                         unoptimized
+                        className='img-bride -z-1 object-cover bg-center'
                     />
                     <div className="person-vertical-label">
                         THE BRIDE

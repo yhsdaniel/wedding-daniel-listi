@@ -273,7 +273,8 @@ img {
 }
 
 .snap-section {
-  height: 100vh;
+  height: 100dvh;
+  min-height: 100svh;
   margin-top: 2rem;
   scroll-snap-align: start;
   scroll-snap-stop: always;
@@ -282,6 +283,11 @@ img {
   justify-content: center;
   position: relative;
   overflow: hidden;
+}
+
+.img-bride {
+  height: 150% !important;
+  top: -330px !important;
 }
 
 .pagination-btn.is-active,
