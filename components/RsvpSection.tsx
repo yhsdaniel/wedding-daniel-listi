@@ -75,7 +75,7 @@ export default function RsvpSection({
   return (
     <>
       <section id="rsvp" data-section className="snap-section" style={{ alignItems: "start" }}>
-        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card h-screen">
+        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card h-full overflow-y-auto no-scrollbar py-[clamp(1.25rem,4dvh,2rem)]">
           <SectionHeader eyebrow="RSVP" />
           <h2 className="section-heading" style={{ margin: "1rem 0", fontSize: "1.5rem" }}>WILL YOU ATTEND?</h2>
           {/* <p className="section-copy mt-4" style={{ fontSize: "0.8rem" }}>
@@ -145,8 +145,8 @@ export default function RsvpSection({
         </motion.div>
       </section>
 
-      <section id="wishes" data-section className="snap-section" style={{ alignItems: "start", paddingTop: "2rem" }}>
-        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card wishes-card">
+      <section id="wishes" data-section className="snap-section" style={{ alignItems: "start" }}>
+        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card wishes-card h-full overflow-y-auto no-scrollbar py-[clamp(1.5rem,5dvh,2.5rem)]">
           <div className="section-header">
             <p className="card-eyebrow">WISHES</p>
             <div className="divider" />

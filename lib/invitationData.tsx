@@ -17,9 +17,9 @@ export const coverImage2 = "https://res.cloudinary.com/q1kpnykw/image/upload/f_a
 export const storyImage =
   "https://res.cloudinary.com/q1kpnykw/image/upload/f_auto,q_auto,w_800/story.jpg";
 export const groomImage =
-  "https://res.cloudinary.com/q1kpnykw/image/upload/groom.jpg";
+  "https://res.cloudinary.com/q1kpnykw/image/upload/f_auto,q_auto,w_800/groom.jpg";
 export const brideImage =
-  "https://res.cloudinary.com/q1kpnykw/image/upload/bride.jpg";
+  "https://res.cloudinary.com/q1kpnykw/image/upload/f_auto,q_auto,w_800/bride.jpg";
 export const giftImage =
   "https://res.cloudinary.com/q1kpnykw/image/upload/f_auto,q_auto,w_800/wedding-gift.jpg";
 export const closingImage =

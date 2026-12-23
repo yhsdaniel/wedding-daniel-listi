@@ -39,7 +39,7 @@ export default function GiftSection({
 
   return (
     <section id="gift" data-section className="snap-section">
-      <div className="content-card gift-card">
+      <div className="content-card gift-card max-h-full overflow-y-auto no-scrollbar py-[clamp(1rem,4dvh,2rem)]">
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}

@@ -30,12 +30,12 @@ export default function QuotesSection() {
         <section
             id="opening"
             data-section
-            className="snap-start relative min-h-screen overflow-hidden bg-transparent"
+            className="snap-section relative w-full overflow-hidden bg-transparent"
         >
-            <div className="relative h-screen">
-                <div className="absolute top-[18%] left-1/2 -translate-x-1/2 flex flex-col items-center gap-4">
+            <div className="w-full h-full flex flex-col items-center gap-[clamp(1rem,5dvh,3.5rem)] px-4 py-[clamp(1rem,4dvh,3rem)] overflow-y-auto no-scrollbar">
+                <div className="flex flex-col items-center gap-[clamp(0.5rem,2dvh,1rem)] shrink-0 mt-auto">
                     <OpeningHeading delay={0.2}>
-                        <div className="relative w-[120px] h-[160px]">
+                        <div className="relative w-[120px] h-[160px] origin-center [@media(max-height:660px)]:scale-85">
                             <h2
                                 className="belgantFont absolute m-0 -left-2 -top-5 text-[7rem] leading-none text-white"
                             >
@@ -58,27 +58,23 @@ export default function QuotesSection() {
                             #ourDASTIny
                         </p>
                     </OpeningHeading>
-
                 </div>
 
-                <div className="absolute top-[55%] left-0 right-0 flex flex-col gap-3 px-4">
-
+                <div className="w-full flex flex-col gap-[clamp(0.5rem,2dvh,0.75rem)] shrink-0 mb-auto">
                     <OpeningHeading delay={0.6}>
                         <p
-                            className="m-0 px-2 text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-white">
+                            className="m-0 px-2 text-[clamp(1.6rem,4vw,2.8rem)] font-semibold text-white">
                             Mark 10:6-9
                         </p>
                     </OpeningHeading>
 
                     <OpeningHeading delay={0.8}>
                         <p
-                            className="m-0 px-2 text-sm leading-7 text-white/90">
+                            className="m-0 px-2 text-sm leading-6 [@media(min-height:660px)]:leading-7 text-white/90">
                             "But at the beginning of creation God 'made them male and female.' 'For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.' So they are no longer two, but one flesh. Therefore what God has joined together, let no one separate."
                         </p>
                     </OpeningHeading>
-
                 </div>
-
             </div>
         </section>
     );

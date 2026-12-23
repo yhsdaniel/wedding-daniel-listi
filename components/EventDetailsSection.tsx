@@ -20,7 +20,7 @@ export default function EventDetailsSection({
   return (
     <>
       <section id="details" data-section className="snap-section">
-        <div className="content-card">
+        <div className="content-card max-h-full overflow-y-auto no-scrollbar">
           <SectionHeader eyebrow="EVENT DETAILS" />
           <div className="event-grid grid grid-cols-1 md:grid-cols-2 gap-8 min-[480px]:p-4 p-0"> {/* Sesuaikan background induk jika perlu */}
             {events.map((eventCard, index) => (

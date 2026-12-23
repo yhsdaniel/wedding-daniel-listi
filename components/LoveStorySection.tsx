@@ -58,7 +58,7 @@ export default function LoveStorySection({ storyImage }: { storyImage: string })
 
     return (
         <section id="story" data-section className="snap-section">
-            <div className="content-card story-card">
+            <div className="content-card story-card max-h-full overflow-y-auto no-scrollbar">
                 <motion.div
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}

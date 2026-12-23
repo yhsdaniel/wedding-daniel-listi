@@ -93,9 +93,9 @@ export default function GallerySection({
 
   return (
     <section id="gallery" data-section className="snap-section w-full overflow-hidden text-white">
-      <div className="w-full min-h-screen flex flex-col justify-between relative py-28">
+      <div className="w-full h-full flex flex-col justify-evenly relative py-[clamp(1.25rem,5dvh,4rem)] gap-[clamp(1rem,3dvh,2rem)] overflow-y-auto no-scrollbar">
         {/* ================= BARIS 1 (ROW ATAS) ================= */}
-        <div className="gallery-title-block relative w-full mb-12">
+        <div className="gallery-title-block relative w-full mb-8 [@media(min-height:700px)]:mb-12 shrink-0">
           <OpeningHeading className="relative group w-full" delay={0.6}>
             {(scroll1.left && isDesktop) && (
               <button
@@ -165,7 +165,7 @@ export default function GallerySection({
         </div>
 
         {/* ================= BARIS 2 (ROW BAWAH) ================= */}
-        <div className="gallery-title-block w-full mt-4">
+        <div className="gallery-title-block w-full mt-2 [@media(min-height:700px)]:mt-4 shrink-0">
           <OpeningHeading className="relative group w-full" delay={0.6}>
             {(scroll2.left && isDesktop) && (
               <button

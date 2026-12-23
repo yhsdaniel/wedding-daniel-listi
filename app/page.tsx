@@ -354,9 +354,9 @@ export default function Home() {
 
         <LeftSideSection />
 
-        <main className={`content-column relative flex-1 ${!invitationOpen ? 'invisible' : 'visible'}`}>
+        <main className={`content-column relative w-full shrink-0 lg:w-[440px] xl:w-[clamp(440px,33.333vw,720px)] ${!invitationOpen ? 'invisible' : 'visible'}`}>
           <Preloader isVisible={isVisible} setIsVisible={setIsVisible} />
-          <div className="elixir-background xl:w-4/12" style={{ marginLeft: 'auto' }} aria-hidden="true">
+          <div className="elixir-background w-full lg:w-[440px] xl:w-[clamp(440px,33.333vw,720px)]" style={{ marginLeft: 'auto' }} aria-hidden="true">
             <Image
               src={backgroundPage}
               alt="Hero Background"

@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react'
-import { motion, px } from "framer-motion";
+import { motion } from "framer-motion";
 import { groomImage, brideImage } from '@/lib/invitationData';
 import Image from 'next/image';
 
@@ -28,21 +28,19 @@ export default function CoupleSection() {
     return (
         <>
             <section id="couple-groom" data-section className="snap-section">
-                <article
-                    className="relative h-screen w-full overflow-hidden bg-cover bg-center"
-                    style={{ backgroundImage: `linear-gradient(180deg, #00000000 0%, #000000CC 100%)` }}
-                >
+                <article className="relative h-full w-full overflow-hidden isolate">
                     <Image
                         src={groomImage}
-                        alt="background cover"
+                        alt="Daniel - The Groom"
                         fill
-                        style={{
-                            objectFit: 'cover',
-                            zIndex: -1,
-                        }}
                         priority
-                        sizes='(max-width: 768px) 100vw, 800px'
+                        sizes="(max-width: 1023px) 100vw, (max-width: 1279px) 440px, 34vw"
                         unoptimized
+                        className="object-cover object-[50%_40%] z-0"
+                    />
+                    <div
+                        className="absolute inset-0 z-[1] pointer-events-none"
+                        style={{ background: "linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%)" }}
                     />
                     <div className="person-vertical-label text-black/80">
                         THE GROOM
@@ -102,23 +100,19 @@ export default function CoupleSection() {
             </section >
 
             <section id="couple-bride" data-section className="snap-section">
-                <article
-                    className="relative h-screen w-full overflow-hidden bg-cover bg-center"
-                    style={{ backgroundImage: `linear-gradient(180deg, #00000000 0%, #000000CC 100%)` }}
-                >
+                <article className="relative h-full w-full overflow-hidden isolate">
                     <Image
                         src={brideImage}
-                        alt="background cover"
+                        alt="Listi - The Bride"
                         fill
-                        // style={{
-                        //     objectFit: 'cover',
-                        //     backgroundPosition: 'center',
-                        //     zIndex: -1,
-                        // }}
                         priority
-                        sizes='(max-width: 768px) 100vw, 800px'
+                        sizes="(max-width: 1023px) 100vw, (max-width: 1279px) 440px, 34vw"
                         unoptimized
-                        className='img-bride -z-1 object-cover bg-center'
+                        className="object-cover object-[52%_55%] z-0 img-bride"
+                    />
+                    <div
+                        className="absolute inset-0 z-1 pointer-events-none"
+                        style={{ background: "linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%)" }}
                     />
                     <div className="person-vertical-label">
                         THE BRIDE
@@ -165,7 +159,7 @@ export default function CoupleSection() {
                             whileInView={{ opacity: 1 }}
                             viewport={{ once: false, amount: 0.25 }}
                             transition={{ duration: 0.75, delay: 0.9 }}
-                            className="inline-link py-1 px-4 bg-white/ rounded-xl opacity-100 hover:opacity-100 transition-opacity"
+                            className="inline-link py-1 px-4 bg-white rounded-xl opacity-100 hover:opacity-100 transition-opacity"
                             style={{ backgroundColor: 'rgba(255, 255, 255, 0.6)' }}
                             href="https://instagram.com/lis.lingz"
                             target="_blank"

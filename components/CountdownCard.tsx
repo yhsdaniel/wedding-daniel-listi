@@ -43,15 +43,18 @@ export default function CountdownCard({ countdown, calendarUrl }: CountdownProps
   ];
 
   return (
-    <div className="content-card countdown-card snap-section flex-col" style={{ alignItems: "flex-start", paddingLeft: "4rem" }}>
-      <OpeningHeading className="absolute left-[15px] top-[120px] flex flex-col gap-3 text-3xl font-serif tracking-widest text-white/50 leading-none" delay={0.2}>
+    <div className="content-card countdown-card snap-section flex-col" style={{ alignItems: "flex-start", paddingLeft: "4rem", marginTop: "2rem" }}>
+      <OpeningHeading className="absolute left-[15px] top-[clamp(76px,15dvh,120px)] flex flex-col gap-3 text-3xl font-serif tracking-widest text-white/50 leading-none" delay={0.2}>
         <span>30</span>
         <span>01</span>
         <span>27</span>
       </OpeningHeading>
-      <div className="absolute left-8 h-[110px] top-0 w-[1px] bg-white/30 z-10 flex flex-col justify-between pt-10 pb-6"></div>
-      <div className="absolute left-8 h-[calc(100vh-255px)] bottom-0 w-[1px] bg-white/30 z-10 flex flex-col justify-between pt-10 pb-6"></div>
-      <OpeningHeading className="w-full text-2xl text-left top-[30%] reanimate fade" delay={0.2}>
+      <div className="absolute left-8 top-0 h-[clamp(66px,13dvh,110px)] w-[1px] bg-white/30 z-10"></div>
+      <div
+        className="absolute left-8 bottom-0 w-[1px] bg-white/30 z-10"
+        style={{ top: "clamp(211px, calc(15dvh + 135px), 255px)" }}
+      ></div>
+      <OpeningHeading className="w-full text-2xl text-left reanimate fade" delay={0.2}>
         ALMOST TIME FOR OUR CELEBRATION
       </OpeningHeading>
       <OpeningHeading className="flex gap-6 w-full my-6" delay={0.4}>
