@@ -146,7 +146,7 @@ export default function RsvpSection({
       </section>
 
       <section id="wishes" data-section className="snap-section" style={{ alignItems: "start" }}>
-        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card wishes-card h-full overflow-y-auto no-scrollbar py-[clamp(1.5rem,5dvh,2.5rem)]">
+        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card wishes-card h-full py-[clamp(1.5rem,5dvh,2.5rem)]">
           <div className="section-header">
             <p className="card-eyebrow">WISHES</p>
             <div className="divider" />
