@@ -21,9 +21,9 @@ type RsvpProps = {
 };
 
 const fadeUp = {
-  initial: { opacity: 0, y: 24 },
+  initial: { opacity: 0, y: 12 },
   whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, amount: 0.24 },
+  viewport: { once: true, amount: 0.15 },
 };
 
 const WISHES_PER_PAGE = 3;
@@ -75,15 +75,15 @@ export default function RsvpSection({
   return (
     <>
       <section id="rsvp" data-section className="snap-section" style={{ alignItems: "start" }}>
-        <motion.div {...fadeUp} transition={{ duration: 0.75 }} className="content-card h-full overflow-y-auto no-scrollbar py-[clamp(1.25rem,4dvh,2rem)]">
+        <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="content-card h-full py-[clamp(1rem,3.5dvh,2rem)]">
           <SectionHeader eyebrow="RSVP" />
-          <h2 className="section-heading" style={{ margin: "1rem 0", fontSize: "1.5rem" }}>WILL YOU ATTEND?</h2>
+          <h2 className="section-heading" style={{ margin: "0.5rem 0", fontSize: "1.5rem" }}>WILL YOU ATTEND?</h2>
           {/* <p className="section-copy mt-4" style={{ fontSize: "0.8rem" }}>
             We kindly request your prompt response to confirm your attendance at our
             upcoming event. Alongside your RSVP, please take a moment to extend your
             warm regards and best wishes.
           </p> */}
-          <form className="rsvp-form" onSubmit={onSubmit}>
+          <form className="rsvp-form" onSubmit={onSubmit} style={{ marginTop: "0.75rem", gap: "0.75rem" }}>
             <label className="field">
               <span>NAME</span>
               <input
@@ -130,10 +130,11 @@ export default function RsvpSection({
             <label className="field">
               <span>WISHES</span>
               <textarea
-                rows={4}
+                rows={3}
                 value={wishesText}
                 onChange={(event) => onWishesTextChange(event.target.value)}
                 placeholder="Write your wishes and blessings"
+                className="resize-none"
                 maxLength={500}
               />
             </label>
