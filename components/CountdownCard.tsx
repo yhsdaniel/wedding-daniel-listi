@@ -43,7 +43,7 @@ export default function CountdownCard({ countdown, calendarUrl }: CountdownProps
   ];
 
   return (
-    <div className="content-card countdown-card snap-section flex-col" style={{ alignItems: "flex-start", paddingLeft: "4rem", marginTop: "2rem" }}>
+    <div className="content-card countdown-card snap-section flex-col" style={{ alignItems: "flex-start", paddingLeft: "4rem", marginTop: "0" }}>
       <OpeningHeading className="absolute left-[15px] top-[clamp(76px,15dvh,120px)] flex flex-col gap-3 text-3xl font-serif tracking-widest text-white/50 leading-none" delay={0.2}>
         <span>30</span>
         <span>01</span>

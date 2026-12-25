@@ -148,9 +148,8 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    const overflow = invitationOpen ? "auto" : "hidden";
-    document.documentElement.style.overflow = overflow;
-    document.body.style.overflow = overflow;
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
 
     return () => {
       document.documentElement.style.overflow = "";
